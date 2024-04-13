@@ -1,8 +1,8 @@
 
-# DCAT version 2, focus on services and provenance
+# New classes
 
 ## DataService
 
 ## Selection of new properties
 
-## compressformat
+# compressformat
